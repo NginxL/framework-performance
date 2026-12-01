@@ -38,11 +38,12 @@ const IGNORED_BUILD_FILES = [
   '/required-server-files.js',
   '/shims.js',
 ]
-const SOURCE_FILE_GLOB = '**/*.{js,jsx,mjs,cjs,ts,mts,cts,tsx,vue,svelte}'
+const SOURCE_FILE_GLOB =
+  '**/*.{js,jsx,mjs,cjs,ts,mts,cts,tsx,vue,svelte,css,html}'
 
 function normalizeBaselineTarget(
   featureIds: string[],
-  target: Awaited<ReturnType<typeof detectBaselineTargetForFeatures>>,
+  target: ReturnType<typeof detectBaselineTargetForFeatures>,
 ): BrowserBaselineTarget {
   if (featureIds.length === 0) {
     return { status: null, reason: null }
@@ -114,15 +115,20 @@ export async function runBrowserBaselineScan(
         'starter-void',
       ].includes(packageName)
     ) {
-      for (const features of featuresByFile.values())
-        features.delete('temporal')
+      for (const features of featuresByFile.values()) {
+        for (const feature of features) {
+          if (feature.id === 'temporal') features.delete(feature)
+        }
+      }
     }
-    const [detectedTarget, detectedBaselineYear] = await Promise.all([
-      detectBaselineTargetForFeatures(featuresByFile),
-      detectBaselineYearForFeatures(featuresByFile),
-    ])
+    const detectedTarget = detectBaselineTargetForFeatures(featuresByFile)
+    const detectedBaselineYear = detectBaselineYearForFeatures(featuresByFile)
     const featureIds = [
-      ...new Set([...featuresByFile.values()].flatMap((ids) => [...ids])),
+      ...new Set(
+        [...featuresByFile.values()].flatMap((features) =>
+          [...features].map(({ id }) => id),
+        ),
+      ),
     ].sort()
     const target = normalizeBaselineTarget(featureIds, detectedTarget)
     const stats = BrowserBaselineBenchmark.parse({
