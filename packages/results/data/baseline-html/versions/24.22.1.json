@@ -1,6 +1,6 @@
 {
   "framework": "baseline-html",
-  "timingMeasuredAt": "2026-12-04T12:01:54.803Z",
+  "timingMeasuredAt": "2026-12-04T13:31:04.107Z",
   "projects": {
     "app": {
       "path": "packages/app-baseline-html",
@@ -19,119 +19,119 @@
         {
           "requestThroughput": {
             "unit": "ops/s",
-            "mean": 830.7655755663242,
-            "median": 818.0133074403867,
-            "min": 231.62860854207796,
-            "max": 6250.312515595147
+            "mean": 822.0334690918643,
+            "median": 815.4777680373576,
+            "min": 172.19836700844445,
+            "max": 6600.180844953945
           },
           "latency": {
             "unit": "ms",
-            "mean": 1.2274533044065277,
-            "median": 1.2224740000001475,
-            "min": 0.15999200000078417,
-            "max": 4.31725600000027
+            "mean": 1.2329695617063137,
+            "median": 1.226274999999987,
+            "min": 0.1515110000000277,
+            "max": 5.807256000000052
           },
-          "requests": { "value": 8147, "unit": "requests" }
+          "requests": { "value": 8111, "unit": "requests" }
         },
         {
           "requestThroughput": {
             "unit": "ops/s",
-            "mean": 827.1099844255947,
-            "median": 821.7737163894911,
-            "min": 173.12596766600166,
-            "max": 6738.045023611229
+            "mean": 815.2528880404357,
+            "median": 815.1846067053478,
+            "min": 143.28043419698284,
+            "max": 6182.915368323251
           },
           "latency": {
             "unit": "ms",
-            "mean": 1.2242563885420437,
-            "median": 1.2168799999999464,
-            "min": 0.14841100000012375,
-            "max": 5.776140999998461
+            "mean": 1.244644389172372,
+            "median": 1.2267160000010335,
+            "min": 0.1617359999982,
+            "max": 6.97932000000219
           },
-          "requests": { "value": 8169, "unit": "requests" }
+          "requests": { "value": 8035, "unit": "requests" }
         },
         {
           "requestThroughput": {
             "unit": "ops/s",
-            "mean": 826.4344733059871,
-            "median": 821.6413765470019,
-            "min": 350.2635558124691,
-            "max": 6547.930853926252
+            "mean": 823.0179467242866,
+            "median": 816.3391922001232,
+            "min": 388.967179338543,
+            "max": 6174.745291837276
           },
           "latency": {
             "unit": "ms",
-            "mean": 1.2209678270052562,
-            "median": 1.2170759999971779,
-            "min": 0.15271999999822583,
-            "max": 2.8549930000008317
+            "mean": 1.2263716828939266,
+            "median": 1.2249809999993886,
+            "min": 0.16194999999788706,
+            "max": 2.570910999998887
           },
-          "requests": { "value": 8191, "unit": "requests" }
+          "requests": { "value": 8155, "unit": "requests" }
         },
         {
           "requestThroughput": {
             "unit": "ops/s",
-            "mean": 823.6784216736103,
-            "median": 821.4422719129739,
-            "min": 115.8622083197901,
-            "max": 6560.388374909429
+            "mean": 825.100702952621,
+            "median": 819.6546630955365,
+            "min": 249.65622338027993,
+            "max": 6572.418189736036
           },
           "latency": {
             "unit": "ms",
-            "mean": 1.22969992315257,
-            "median": 1.2173709999988205,
-            "min": 0.15243000000191387,
-            "max": 8.630941999999777
+            "mean": 1.222398914069142,
+            "median": 1.2200260000026901,
+            "min": 0.15215100000204984,
+            "max": 4.00550800000201
           },
-          "requests": { "value": 8133, "unit": "requests" }
+          "requests": { "value": 8181, "unit": "requests" }
         },
         {
           "requestThroughput": {
             "unit": "ops/s",
-            "mean": 830.3183766025901,
-            "median": 821.7298234561771,
-            "min": 189.1732014973985,
-            "max": 6897.836149041159
+            "mean": 829.5672341203141,
+            "median": 822.7100893024649,
+            "min": 329.9164981346192,
+            "max": 6487.145720650915
           },
           "latency": {
             "unit": "ms",
-            "mean": 1.2191054163111115,
-            "median": 1.2169449999928474,
-            "min": 0.14497299999493407,
-            "max": 5.286160999996355
+            "mean": 1.215910406930087,
+            "median": 1.2154950000040117,
+            "min": 0.1541510000024573,
+            "max": 3.0310699999972712
           },
-          "requests": { "value": 8203, "unit": "requests" }
+          "requests": { "value": 8225, "unit": "requests" }
         }
       ]
     },
     "requestThroughput": {
       "unit": "ops/s",
-      "mean": 827.6613663148213,
-      "median": 827.1099844255947,
-      "min": 823.6784216736103,
-      "max": 830.7655755663242,
+      "mean": 822.9944481859044,
+      "median": 823.0179467242866,
+      "min": 815.2528880404357,
+      "max": 829.5672341203141,
       "variance": {
-        "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-        "mean": { "percentChange": -0.5141651043489306, "valueChange": -4.277539543425405 },
-        "median": { "percentChange": -0.6355156848042853, "valueChange": -5.2900326689493795 },
-        "min": { "percentChange": -0.4536916722031198, "valueChange": -3.753991953736545 },
-        "max": { "percentChange": -0.5264173590841237, "valueChange": -4.396437814915316 }
+        "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+        "mean": { "percentChange": -0.5638680647492887, "valueChange": -4.666918128916905 },
+        "median": { "percentChange": -0.49473924609311554, "valueChange": -4.092037701308072 },
+        "min": { "percentChange": -1.0229154256651511, "valueChange": -8.42553363317461 },
+        "max": { "percentChange": -0.14424543833477854, "valueChange": -1.1983414460100903 }
       }
     },
     "latency": {
       "unit": "ms",
-      "mean": 1.2242965718835017,
-      "median": 1.2242563885420437,
-      "min": 1.2191054163111115,
-      "max": 1.22969992315257,
+      "mean": 1.2284589909543684,
+      "median": 1.2263716828939266,
+      "min": 1.215910406930087,
+      "max": 1.244644389172372,
       "variance": {
-        "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-        "mean": { "percentChange": 0.5487169817607993, "valueChange": 0.006681261977971031 },
-        "median": { "percentChange": 0.3478051128076819, "valueChange": 0.004243268010134527 },
-        "min": { "percentChange": 0.6320595002905499, "valueChange": 0.007657074336562486 },
-        "max": { "percentChange": 0.48739322917116396, "valueChange": 0.005964404063005135 }
+        "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+        "mean": { "percentChange": 0.3399845402215788, "valueChange": 0.004162419070866674 },
+        "median": { "percentChange": 0.17278197374996285, "valueChange": 0.002115294351882957 },
+        "min": { "percentChange": -0.26207818768390295, "valueChange": -0.0031950093810244606 },
+        "max": { "percentChange": 1.2152937264148918, "valueChange": 0.014944466019801927 }
       }
     },
-    "requests": { "value": 40843, "unit": "requests" },
+    "requests": { "value": 40707, "unit": "requests" },
     "bodySize": { "value": 99149, "unit": "bytes" },
     "duplicationFactor": { "value": 1, "unit": "ratio" }
   },
@@ -146,321 +146,321 @@
           "stage1": {
             "connections": 1,
             "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 3017, "unit": "requests" },
+            "requests": { "value": 2881, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 603.4, "unit": "requests" },
-            "bytesPerSecond": { "value": 114235801.6, "unit": "bytes" },
-            "avgLatency": { "value": 1.03, "unit": "ms" },
+            "requestsPerSecond": { "value": 576.21, "unit": "requests" },
+            "bytesPerSecond": { "value": 109084672, "unit": "bytes" },
+            "avgLatency": { "value": 1.05, "unit": "ms" },
             "p50Latency": { "value": 1, "unit": "ms" },
             "p75Latency": { "value": 1, "unit": "ms" },
             "p90Latency": { "value": 1, "unit": "ms" },
             "p99Latency": { "value": 2, "unit": "ms" },
-            "maxLatency": { "value": 4, "unit": "ms" }
+            "maxLatency": { "value": 5, "unit": "ms" }
           },
           "stage2": {
             "connections": 5,
             "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 6449, "unit": "requests" },
+            "requests": { "value": 6560, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1289.8, "unit": "requests" },
-            "bytesPerSecond": { "value": 244174028.8, "unit": "bytes" },
-            "avgLatency": { "value": 3.14, "unit": "ms" },
+            "requestsPerSecond": { "value": 1312, "unit": "requests" },
+            "bytesPerSecond": { "value": 248394547.2, "unit": "bytes" },
+            "avgLatency": { "value": 3.09, "unit": "ms" },
             "p50Latency": { "value": 3, "unit": "ms" },
             "p75Latency": { "value": 3, "unit": "ms" },
             "p90Latency": { "value": 3, "unit": "ms" },
             "p99Latency": { "value": 5, "unit": "ms" },
-            "maxLatency": { "value": 8, "unit": "ms" }
+            "maxLatency": { "value": 7, "unit": "ms" }
           },
           "stage3": {
             "connections": 10,
             "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 7655, "unit": "requests" },
+            "requests": { "value": 7585, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1531, "unit": "requests" },
-            "bytesPerSecond": { "value": 289800192, "unit": "bytes" },
+            "requestsPerSecond": { "value": 1517, "unit": "requests" },
+            "bytesPerSecond": { "value": 287283609.61, "unit": "bytes" },
             "avgLatency": { "value": 6.17, "unit": "ms" },
             "p50Latency": { "value": 6, "unit": "ms" },
             "p75Latency": { "value": 6, "unit": "ms" },
             "p90Latency": { "value": 7, "unit": "ms" },
             "p99Latency": { "value": 8, "unit": "ms" },
-            "maxLatency": { "value": 10, "unit": "ms" }
+            "maxLatency": { "value": 13, "unit": "ms" }
           },
           "stage4": {
             "connections": 25,
             "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 8451, "unit": "requests" },
+            "requests": { "value": 8188, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1690.2, "unit": "requests" },
-            "bytesPerSecond": { "value": 319999180.8, "unit": "bytes" },
-            "avgLatency": { "value": 14.38, "unit": "ms" },
+            "requestsPerSecond": { "value": 1637.6, "unit": "requests" },
+            "bytesPerSecond": { "value": 310037708.8, "unit": "bytes" },
+            "avgLatency": { "value": 14.73, "unit": "ms" },
             "p50Latency": { "value": 14, "unit": "ms" },
-            "p75Latency": { "value": 15, "unit": "ms" },
+            "p75Latency": { "value": 16, "unit": "ms" },
             "p90Latency": { "value": 16, "unit": "ms" },
-            "p99Latency": { "value": 17, "unit": "ms" },
-            "maxLatency": { "value": 67, "unit": "ms" }
+            "p99Latency": { "value": 18, "unit": "ms" },
+            "maxLatency": { "value": 43, "unit": "ms" }
           },
           "stage5": {
             "connections": 50,
             "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 8634, "unit": "requests" },
+            "requests": { "value": 8038, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1726.8, "unit": "requests" },
-            "bytesPerSecond": { "value": 326919782.4, "unit": "bytes" },
-            "avgLatency": { "value": 28.36, "unit": "ms" },
-            "p50Latency": { "value": 28, "unit": "ms" },
-            "p75Latency": { "value": 29, "unit": "ms" },
-            "p90Latency": { "value": 29, "unit": "ms" },
-            "p99Latency": { "value": 35, "unit": "ms" },
-            "maxLatency": { "value": 78, "unit": "ms" }
+            "requestsPerSecond": { "value": 1607.6, "unit": "requests" },
+            "bytesPerSecond": { "value": 304322969.61, "unit": "bytes" },
+            "avgLatency": { "value": 30.51, "unit": "ms" },
+            "p50Latency": { "value": 30, "unit": "ms" },
+            "p75Latency": { "value": 31, "unit": "ms" },
+            "p90Latency": { "value": 32, "unit": "ms" },
+            "p99Latency": { "value": 43, "unit": "ms" },
+            "maxLatency": { "value": 105, "unit": "ms" }
           },
           "stage6": {
             "connections": 100,
             "duration": { "value": 5010, "unit": "ms" },
-            "requests": { "value": 8482, "unit": "requests" },
+            "requests": { "value": 8363, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1696.4, "unit": "requests" },
-            "bytesPerSecond": { "value": 321152614.4, "unit": "bytes" },
-            "avgLatency": { "value": 58, "unit": "ms" },
-            "p50Latency": { "value": 57, "unit": "ms" },
-            "p75Latency": { "value": 62, "unit": "ms" },
-            "p90Latency": { "value": 80, "unit": "ms" },
-            "p99Latency": { "value": 99, "unit": "ms" },
-            "maxLatency": { "value": 424, "unit": "ms" }
+            "requestsPerSecond": { "value": 1672.6, "unit": "requests" },
+            "bytesPerSecond": { "value": 316643737.61, "unit": "bytes" },
+            "avgLatency": { "value": 58.89, "unit": "ms" },
+            "p50Latency": { "value": 58, "unit": "ms" },
+            "p75Latency": { "value": 61, "unit": "ms" },
+            "p90Latency": { "value": 73, "unit": "ms" },
+            "p99Latency": { "value": 102, "unit": "ms" },
+            "maxLatency": { "value": 790, "unit": "ms" }
           },
           "stage7": {
             "connections": 200,
             "duration": { "value": 5010, "unit": "ms" },
-            "requests": { "value": 8553, "unit": "requests" },
+            "requests": { "value": 8445, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1710.6, "unit": "requests" },
-            "bytesPerSecond": { "value": 323826483.2, "unit": "bytes" },
-            "avgLatency": { "value": 114.97, "unit": "ms" },
-            "p50Latency": { "value": 93, "unit": "ms" },
-            "p75Latency": { "value": 111, "unit": "ms" },
-            "p90Latency": { "value": 135, "unit": "ms" },
-            "p99Latency": { "value": 322, "unit": "ms" },
-            "maxLatency": { "value": 4816, "unit": "ms" }
+            "requestsPerSecond": { "value": 1689, "unit": "requests" },
+            "bytesPerSecond": { "value": 319737036.8, "unit": "bytes" },
+            "avgLatency": { "value": 116.61, "unit": "ms" },
+            "p50Latency": { "value": 89, "unit": "ms" },
+            "p75Latency": { "value": 113, "unit": "ms" },
+            "p90Latency": { "value": 139, "unit": "ms" },
+            "p99Latency": { "value": 632, "unit": "ms" },
+            "maxLatency": { "value": 4041, "unit": "ms" }
           }
         },
         {
           "stage1": {
             "connections": 1,
             "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 2955, "unit": "requests" },
+            "requests": { "value": 2954, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 591, "unit": "requests" },
-            "bytesPerSecond": { "value": 111889612.8, "unit": "bytes" },
-            "avgLatency": { "value": 1.05, "unit": "ms" },
+            "requestsPerSecond": { "value": 590.8, "unit": "requests" },
+            "bytesPerSecond": { "value": 111850291.2, "unit": "bytes" },
+            "avgLatency": { "value": 1.03, "unit": "ms" },
             "p50Latency": { "value": 1, "unit": "ms" },
             "p75Latency": { "value": 1, "unit": "ms" },
             "p90Latency": { "value": 1, "unit": "ms" },
-            "p99Latency": { "value": 4, "unit": "ms" },
+            "p99Latency": { "value": 2, "unit": "ms" },
             "maxLatency": { "value": 5, "unit": "ms" }
           },
           "stage2": {
             "connections": 5,
             "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 6626, "unit": "requests" },
+            "requests": { "value": 6236, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1325.2, "unit": "requests" },
-            "bytesPerSecond": { "value": 250911129.6, "unit": "bytes" },
-            "avgLatency": { "value": 3.1, "unit": "ms" },
+            "requestsPerSecond": { "value": 1247.2, "unit": "requests" },
+            "bytesPerSecond": { "value": 236152422.4, "unit": "bytes" },
+            "avgLatency": { "value": 3.49, "unit": "ms" },
+            "p50Latency": { "value": 3, "unit": "ms" },
+            "p75Latency": { "value": 4, "unit": "ms" },
+            "p90Latency": { "value": 4, "unit": "ms" },
+            "p99Latency": { "value": 7, "unit": "ms" },
+            "maxLatency": { "value": 7, "unit": "ms" }
+          },
+          "stage3": {
+            "connections": 10,
+            "duration": { "value": 5000, "unit": "ms" },
+            "requests": { "value": 7148, "unit": "requests" },
+            "errors": { "value": 0, "unit": "errors" },
+            "requestsPerSecond": { "value": 1429.6, "unit": "requests" },
+            "bytesPerSecond": { "value": 270611251.2, "unit": "bytes" },
+            "avgLatency": { "value": 6.37, "unit": "ms" },
+            "p50Latency": { "value": 6, "unit": "ms" },
+            "p75Latency": { "value": 6, "unit": "ms" },
+            "p90Latency": { "value": 7, "unit": "ms" },
+            "p99Latency": { "value": 10, "unit": "ms" },
+            "maxLatency": { "value": 13, "unit": "ms" }
+          },
+          "stage4": {
+            "connections": 25,
+            "duration": { "value": 5000, "unit": "ms" },
+            "requests": { "value": 7767, "unit": "requests" },
+            "errors": { "value": 0, "unit": "errors" },
+            "requestsPerSecond": { "value": 1553.4, "unit": "requests" },
+            "bytesPerSecond": { "value": 294099353.61, "unit": "bytes" },
+            "avgLatency": { "value": 15.6, "unit": "ms" },
+            "p50Latency": { "value": 15, "unit": "ms" },
+            "p75Latency": { "value": 16, "unit": "ms" },
+            "p90Latency": { "value": 18, "unit": "ms" },
+            "p99Latency": { "value": 19, "unit": "ms" },
+            "maxLatency": { "value": 33, "unit": "ms" }
+          },
+          "stage5": {
+            "connections": 50,
+            "duration": { "value": 5000, "unit": "ms" },
+            "requests": { "value": 8129, "unit": "requests" },
+            "errors": { "value": 0, "unit": "errors" },
+            "requestsPerSecond": { "value": 1625.8, "unit": "requests" },
+            "bytesPerSecond": { "value": 307783270.4, "unit": "bytes" },
+            "avgLatency": { "value": 30.19, "unit": "ms" },
+            "p50Latency": { "value": 30, "unit": "ms" },
+            "p75Latency": { "value": 32, "unit": "ms" },
+            "p90Latency": { "value": 33, "unit": "ms" },
+            "p99Latency": { "value": 45, "unit": "ms" },
+            "maxLatency": { "value": 139, "unit": "ms" }
+          },
+          "stage6": {
+            "connections": 100,
+            "duration": { "value": 5010, "unit": "ms" },
+            "requests": { "value": 8210, "unit": "requests" },
+            "errors": { "value": 0, "unit": "errors" },
+            "requestsPerSecond": { "value": 1642, "unit": "requests" },
+            "bytesPerSecond": { "value": 310824140.8, "unit": "bytes" },
+            "avgLatency": { "value": 60.06, "unit": "ms" },
+            "p50Latency": { "value": 60, "unit": "ms" },
+            "p75Latency": { "value": 61, "unit": "ms" },
+            "p90Latency": { "value": 75, "unit": "ms" },
+            "p99Latency": { "value": 105, "unit": "ms" },
+            "maxLatency": { "value": 656, "unit": "ms" }
+          },
+          "stage7": {
+            "connections": 200,
+            "duration": { "value": 5010, "unit": "ms" },
+            "requests": { "value": 8313, "unit": "requests" },
+            "errors": { "value": 0, "unit": "errors" },
+            "requestsPerSecond": { "value": 1662.6, "unit": "requests" },
+            "bytesPerSecond": { "value": 314703872, "unit": "bytes" },
+            "avgLatency": { "value": 118.09, "unit": "ms" },
+            "p50Latency": { "value": 90, "unit": "ms" },
+            "p75Latency": { "value": 114, "unit": "ms" },
+            "p90Latency": { "value": 144, "unit": "ms" },
+            "p99Latency": { "value": 531, "unit": "ms" },
+            "maxLatency": { "value": 4946, "unit": "ms" }
+          }
+        },
+        {
+          "stage1": {
+            "connections": 1,
+            "duration": { "value": 5000, "unit": "ms" },
+            "requests": { "value": 2967, "unit": "requests" },
+            "errors": { "value": 0, "unit": "errors" },
+            "requestsPerSecond": { "value": 593.4, "unit": "requests" },
+            "bytesPerSecond": { "value": 112361472, "unit": "bytes" },
+            "avgLatency": { "value": 1.03, "unit": "ms" },
+            "p50Latency": { "value": 1, "unit": "ms" },
+            "p75Latency": { "value": 1, "unit": "ms" },
+            "p90Latency": { "value": 1, "unit": "ms" },
+            "p99Latency": { "value": 2, "unit": "ms" },
+            "maxLatency": { "value": 5, "unit": "ms" }
+          },
+          "stage2": {
+            "connections": 5,
+            "duration": { "value": 5000, "unit": "ms" },
+            "requests": { "value": 6374, "unit": "requests" },
+            "errors": { "value": 0, "unit": "errors" },
+            "requestsPerSecond": { "value": 1274.8, "unit": "requests" },
+            "bytesPerSecond": { "value": 241342873.6, "unit": "bytes" },
+            "avgLatency": { "value": 3.14, "unit": "ms" },
             "p50Latency": { "value": 3, "unit": "ms" },
             "p75Latency": { "value": 3, "unit": "ms" },
-            "p90Latency": { "value": 3, "unit": "ms" },
+            "p90Latency": { "value": 4, "unit": "ms" },
             "p99Latency": { "value": 6, "unit": "ms" },
             "maxLatency": { "value": 7, "unit": "ms" }
           },
           "stage3": {
             "connections": 10,
             "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 7712, "unit": "requests" },
+            "requests": { "value": 7307, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1542.4, "unit": "requests" },
-            "bytesPerSecond": { "value": 291949772.8, "unit": "bytes" },
-            "avgLatency": { "value": 6.13, "unit": "ms" },
+            "requestsPerSecond": { "value": 1461.4, "unit": "requests" },
+            "bytesPerSecond": { "value": 276640563.2, "unit": "bytes" },
+            "avgLatency": { "value": 6.19, "unit": "ms" },
             "p50Latency": { "value": 6, "unit": "ms" },
             "p75Latency": { "value": 6, "unit": "ms" },
-            "p90Latency": { "value": 6, "unit": "ms" },
-            "p99Latency": { "value": 8, "unit": "ms" },
-            "maxLatency": { "value": 12, "unit": "ms" }
-          },
-          "stage4": {
-            "connections": 25,
-            "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 8406, "unit": "requests" },
-            "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1681.2, "unit": "requests" },
-            "bytesPerSecond": { "value": 318269030.4, "unit": "bytes" },
-            "avgLatency": { "value": 14.36, "unit": "ms" },
-            "p50Latency": { "value": 14, "unit": "ms" },
-            "p75Latency": { "value": 14, "unit": "ms" },
-            "p90Latency": { "value": 16, "unit": "ms" },
-            "p99Latency": { "value": 17, "unit": "ms" },
-            "maxLatency": { "value": 27, "unit": "ms" }
-          },
-          "stage5": {
-            "connections": 50,
-            "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 8555, "unit": "requests" },
-            "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1711, "unit": "requests" },
-            "bytesPerSecond": { "value": 323983769.61, "unit": "bytes" },
-            "avgLatency": { "value": 28.66, "unit": "ms" },
-            "p50Latency": { "value": 28, "unit": "ms" },
-            "p75Latency": { "value": 30, "unit": "ms" },
-            "p90Latency": { "value": 30, "unit": "ms" },
-            "p99Latency": { "value": 38, "unit": "ms" },
-            "maxLatency": { "value": 56, "unit": "ms" }
-          },
-          "stage6": {
-            "connections": 100,
-            "duration": { "value": 5010, "unit": "ms" },
-            "requests": { "value": 8637, "unit": "requests" },
-            "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1727.4, "unit": "requests" },
-            "bytesPerSecond": { "value": 327077068.8, "unit": "bytes" },
-            "avgLatency": { "value": 57.05, "unit": "ms" },
-            "p50Latency": { "value": 56, "unit": "ms" },
-            "p75Latency": { "value": 61, "unit": "ms" },
-            "p90Latency": { "value": 74, "unit": "ms" },
-            "p99Latency": { "value": 105, "unit": "ms" },
-            "maxLatency": { "value": 249, "unit": "ms" }
-          },
-          "stage7": {
-            "connections": 200,
-            "duration": { "value": 5010, "unit": "ms" },
-            "requests": { "value": 8533, "unit": "requests" },
-            "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1706.6, "unit": "requests" },
-            "bytesPerSecond": { "value": 323092480, "unit": "bytes" },
-            "avgLatency": { "value": 115.19, "unit": "ms" },
-            "p50Latency": { "value": 102, "unit": "ms" },
-            "p75Latency": { "value": 130, "unit": "ms" },
-            "p90Latency": { "value": 166, "unit": "ms" },
-            "p99Latency": { "value": 248, "unit": "ms" },
-            "maxLatency": { "value": 1329, "unit": "ms" }
-          }
-        },
-        {
-          "stage1": {
-            "connections": 1,
-            "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 2874, "unit": "requests" },
-            "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 574.8, "unit": "requests" },
-            "bytesPerSecond": { "value": 108822528, "unit": "bytes" },
-            "avgLatency": { "value": 1.04, "unit": "ms" },
-            "p50Latency": { "value": 1, "unit": "ms" },
-            "p75Latency": { "value": 1, "unit": "ms" },
-            "p90Latency": { "value": 1, "unit": "ms" },
-            "p99Latency": { "value": 3, "unit": "ms" },
-            "maxLatency": { "value": 5, "unit": "ms" }
-          },
-          "stage2": {
-            "connections": 5,
-            "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 6392, "unit": "requests" },
-            "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1278.41, "unit": "requests" },
-            "bytesPerSecond": { "value": 242024448, "unit": "bytes" },
-            "avgLatency": { "value": 3.26, "unit": "ms" },
-            "p50Latency": { "value": 3, "unit": "ms" },
-            "p75Latency": { "value": 3, "unit": "ms" },
-            "p90Latency": { "value": 4, "unit": "ms" },
-            "p99Latency": { "value": 6, "unit": "ms" },
-            "maxLatency": { "value": 9, "unit": "ms" }
-          },
-          "stage3": {
-            "connections": 10,
-            "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 7308, "unit": "requests" },
-            "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1461.6, "unit": "requests" },
-            "bytesPerSecond": { "value": 276732313.61, "unit": "bytes" },
-            "avgLatency": { "value": 6.32, "unit": "ms" },
-            "p50Latency": { "value": 6, "unit": "ms" },
-            "p75Latency": { "value": 6, "unit": "ms" },
-            "p90Latency": { "value": 8, "unit": "ms" },
+            "p90Latency": { "value": 7, "unit": "ms" },
             "p99Latency": { "value": 9, "unit": "ms" },
-            "maxLatency": { "value": 15, "unit": "ms" }
+            "maxLatency": { "value": 13, "unit": "ms" }
           },
           "stage4": {
             "connections": 25,
             "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 7598, "unit": "requests" },
+            "requests": { "value": 8120, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1519.6, "unit": "requests" },
-            "bytesPerSecond": { "value": 287716147.2, "unit": "bytes" },
-            "avgLatency": { "value": 15.95, "unit": "ms" },
+            "requestsPerSecond": { "value": 1624, "unit": "requests" },
+            "bytesPerSecond": { "value": 307468697.61, "unit": "bytes" },
+            "avgLatency": { "value": 14.9, "unit": "ms" },
             "p50Latency": { "value": 15, "unit": "ms" },
-            "p75Latency": { "value": 17, "unit": "ms" },
-            "p90Latency": { "value": 18, "unit": "ms" },
-            "p99Latency": { "value": 24, "unit": "ms" },
-            "maxLatency": { "value": 72, "unit": "ms" }
+            "p75Latency": { "value": 15, "unit": "ms" },
+            "p90Latency": { "value": 17, "unit": "ms" },
+            "p99Latency": { "value": 18, "unit": "ms" },
+            "maxLatency": { "value": 44, "unit": "ms" }
           },
           "stage5": {
             "connections": 50,
-            "duration": { "value": 5000, "unit": "ms" },
-            "requests": { "value": 8087, "unit": "requests" },
+            "duration": { "value": 5010, "unit": "ms" },
+            "requests": { "value": 8223, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1617.4, "unit": "requests" },
-            "bytesPerSecond": { "value": 306210406.4, "unit": "bytes" },
-            "avgLatency": { "value": 30.32, "unit": "ms" },
-            "p50Latency": { "value": 30, "unit": "ms" },
+            "requestsPerSecond": { "value": 1644.6, "unit": "requests" },
+            "bytesPerSecond": { "value": 311296000, "unit": "bytes" },
+            "avgLatency": { "value": 29.82, "unit": "ms" },
+            "p50Latency": { "value": 29, "unit": "ms" },
             "p75Latency": { "value": 31, "unit": "ms" },
-            "p90Latency": { "value": 33, "unit": "ms" },
-            "p99Latency": { "value": 46, "unit": "ms" },
-            "maxLatency": { "value": 55, "unit": "ms" }
+            "p90Latency": { "value": 32, "unit": "ms" },
+            "p99Latency": { "value": 38, "unit": "ms" },
+            "maxLatency": { "value": 57, "unit": "ms" }
           },
           "stage6": {
             "connections": 100,
             "duration": { "value": 5010, "unit": "ms" },
-            "requests": { "value": 7685, "unit": "requests" },
+            "requests": { "value": 8264, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1537, "unit": "requests" },
-            "bytesPerSecond": { "value": 290953625.61, "unit": "bytes" },
-            "avgLatency": { "value": 64.11, "unit": "ms" },
-            "p50Latency": { "value": 63, "unit": "ms" },
-            "p75Latency": { "value": 68, "unit": "ms" },
-            "p90Latency": { "value": 76, "unit": "ms" },
-            "p99Latency": { "value": 113, "unit": "ms" },
-            "maxLatency": { "value": 238, "unit": "ms" }
+            "requestsPerSecond": { "value": 1652.8, "unit": "requests" },
+            "bytesPerSecond": { "value": 312868864, "unit": "bytes" },
+            "avgLatency": { "value": 59.62, "unit": "ms" },
+            "p50Latency": { "value": 59, "unit": "ms" },
+            "p75Latency": { "value": 62, "unit": "ms" },
+            "p90Latency": { "value": 77, "unit": "ms" },
+            "p99Latency": { "value": 107, "unit": "ms" },
+            "maxLatency": { "value": 405, "unit": "ms" }
           },
           "stage7": {
             "connections": 200,
             "duration": { "value": 5010, "unit": "ms" },
-            "requests": { "value": 8031, "unit": "requests" },
+            "requests": { "value": 8089, "unit": "requests" },
             "errors": { "value": 0, "unit": "errors" },
-            "requestsPerSecond": { "value": 1606.2, "unit": "requests" },
-            "bytesPerSecond": { "value": 304060825.61, "unit": "bytes" },
-            "avgLatency": { "value": 122.49, "unit": "ms" },
-            "p50Latency": { "value": 83, "unit": "ms" },
-            "p75Latency": { "value": 106, "unit": "ms" },
-            "p90Latency": { "value": 129, "unit": "ms" },
-            "p99Latency": { "value": 1379, "unit": "ms" },
-            "maxLatency": { "value": 4305, "unit": "ms" }
+            "requestsPerSecond": { "value": 1617.8, "unit": "requests" },
+            "bytesPerSecond": { "value": 306262835.2, "unit": "bytes" },
+            "avgLatency": { "value": 121.47, "unit": "ms" },
+            "p50Latency": { "value": 100, "unit": "ms" },
+            "p75Latency": { "value": 122, "unit": "ms" },
+            "p90Latency": { "value": 154, "unit": "ms" },
+            "p99Latency": { "value": 1086, "unit": "ms" },
+            "maxLatency": { "value": 4291, "unit": "ms" }
           }
         }
       ]
     },
-    "representativeIterationIndex": 0,
-    "totalRequests": { "value": 150640, "unit": "requests" },
+    "representativeIterationIndex": 1,
+    "totalRequests": { "value": 148161, "unit": "requests" },
     "totalErrors": { "value": 0, "unit": "errors" },
     "stage1": {
       "connections": 1,
       "requests": {
         "unit": "requests",
-        "mean": 2948.6666666666665,
-        "median": 2955,
-        "min": 2874,
-        "max": 3017,
+        "mean": 2934,
+        "median": 2954,
+        "min": 2881,
+        "max": 2967,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -2.855260267955204, "valueChange": -86.66666666666697 },
-          "median": { "percentChange": -2.955665024630542, "valueChange": -90 },
-          "min": { "percentChange": -4.708222811671088, "valueChange": -142 },
-          "max": { "percentChange": -0.9195402298850575, "valueChange": -28 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -0.49739995478181714, "valueChange": -14.666666666666515 },
+          "median": { "percentChange": -0.0338409475465313, "valueChange": -1 },
+          "min": { "percentChange": 0.2435629784272791, "valueChange": 7 },
+          "max": { "percentChange": -1.6572754391779914, "valueChange": -50 }
         }
       },
       "errors": {
@@ -470,7 +470,7 @@
         "min": 0,
         "max": 0,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 0, "valueChange": 0 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
@@ -479,44 +479,44 @@
       },
       "requestsPerSecond": {
         "unit": "requests",
-        "mean": 589.7333333333333,
-        "median": 591,
-        "min": 574.8,
-        "max": 603.4,
+        "mean": 586.8033333333333,
+        "median": 590.8,
+        "min": 576.21,
+        "max": 593.4,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -2.8557936756332385, "valueChange": -17.3366666666667 },
-          "median": { "percentChange": -2.955665024630542, "valueChange": -18 },
-          "min": { "percentChange": -4.709802556323682, "valueChange": -28.410000000000082 },
-          "max": { "percentChange": -0.9195402298850612, "valueChange": -5.600000000000023 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -0.4968347275604901, "valueChange": -2.9300000000000637 },
+          "median": { "percentChange": -0.033840947546539, "valueChange": -0.20000000000004547 },
+          "min": { "percentChange": 0.24530271398748815, "valueChange": 1.4100000000000819 },
+          "max": { "percentChange": -1.6572754391779916, "valueChange": -10 }
         }
       },
       "bytesPerSecond": {
         "unit": "bytes",
-        "mean": 111649314.13333333,
-        "median": 111889612.8,
-        "min": 108822528,
-        "max": 114235801.6,
+        "mean": 111098811.73333333,
+        "median": 111850291.2,
+        "min": 109084672,
+        "max": 112361472,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -2.858609089008426, "valueChange": -3285538.1333333403 },
-          "median": { "percentChange": -2.9557210254078328, "valueChange": -3407872 },
-          "min": { "percentChange": -4.705882352941177, "valueChange": -5373952 },
-          "max": { "percentChange": -0.9320829781187889, "valueChange": -1074790.400000006 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -0.49306384394137215, "valueChange": -550502.3999999911 },
+          "median": { "percentChange": -0.035143208574937565, "valueChange": -39321.59999999404 },
+          "min": { "percentChange": 0.2408912978018669, "valueChange": 262144 },
+          "max": { "percentChange": -1.6407549767655276, "valueChange": -1874329.599999994 }
         }
       },
       "avgLatency": {
         "unit": "ms",
-        "mean": 1.04,
-        "median": 1.04,
+        "mean": 1.0366666666666668,
+        "median": 1.03,
         "min": 1.03,
         "max": 1.05,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 0.9708737864077678, "valueChange": 0.010000000000000009 },
-          "median": { "percentChange": 0.9708737864077678, "valueChange": 0.010000000000000009 },
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -0.32051282051280655, "valueChange": -0.0033333333333331883 },
+          "median": { "percentChange": -0.9615384615384623, "valueChange": -0.010000000000000009 },
           "min": { "percentChange": 0, "valueChange": 0 },
-          "max": { "percentChange": 1.9417475728155356, "valueChange": 0.020000000000000018 }
+          "max": { "percentChange": 0, "valueChange": 0 }
         }
       },
       "p50Latency": {
@@ -526,7 +526,7 @@
         "min": 1,
         "max": 1,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 0, "valueChange": 0 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
@@ -540,7 +540,7 @@
         "min": 1,
         "max": 1,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 0, "valueChange": 0 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
@@ -554,7 +554,7 @@
         "min": 1,
         "max": 1,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 0, "valueChange": 0 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
@@ -563,30 +563,30 @@
       },
       "p99Latency": {
         "unit": "ms",
-        "mean": 3,
-        "median": 3,
+        "mean": 2,
+        "median": 2,
         "min": 2,
-        "max": 4,
+        "max": 2,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 50, "valueChange": 1 },
-          "median": { "percentChange": 50, "valueChange": 1 },
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -33.33333333333333, "valueChange": -1 },
+          "median": { "percentChange": -33.33333333333333, "valueChange": -1 },
           "min": { "percentChange": 0, "valueChange": 0 },
-          "max": { "percentChange": 100, "valueChange": 2 }
+          "max": { "percentChange": -50, "valueChange": -2 }
         }
       },
       "maxLatency": {
         "unit": "ms",
-        "mean": 4.666666666666667,
+        "mean": 5,
         "median": 5,
-        "min": 4,
+        "min": 5,
         "max": 5,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 16.666666666666675, "valueChange": 0.666666666666667 },
-          "median": { "percentChange": 25, "valueChange": 1 },
-          "min": { "percentChange": 0, "valueChange": 0 },
-          "max": { "percentChange": 25, "valueChange": 1 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 7.142857142857135, "valueChange": 0.33333333333333304 },
+          "median": { "percentChange": 0, "valueChange": 0 },
+          "min": { "percentChange": 25, "valueChange": 1 },
+          "max": { "percentChange": 0, "valueChange": 0 }
         }
       }
     },
@@ -594,16 +594,16 @@
       "connections": 5,
       "requests": {
         "unit": "requests",
-        "mean": 6489,
-        "median": 6449,
-        "min": 6392,
-        "max": 6626,
+        "mean": 6390,
+        "median": 6374,
+        "min": 6236,
+        "max": 6560,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -3.8666666666666667, "valueChange": -261 },
-          "median": { "percentChange": -4.345891426876298, "valueChange": -293 },
-          "min": { "percentChange": -4.810126582278481, "valueChange": -323 },
-          "max": { "percentChange": -2.4584130722802886, "valueChange": -167 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -1.5256588072122053, "valueChange": -99 },
+          "median": { "percentChange": -1.1629710032563187, "valueChange": -75 },
+          "min": { "percentChange": -2.4405506883604504, "valueChange": -156 },
+          "max": { "percentChange": -0.9960760639903411, "valueChange": -66 }
         }
       },
       "errors": {
@@ -613,7 +613,7 @@
         "min": 0,
         "max": 0,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 0, "valueChange": 0 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
@@ -622,44 +622,44 @@
       },
       "requestsPerSecond": {
         "unit": "requests",
-        "mean": 1297.8033333333333,
-        "median": 1289.8,
-        "min": 1278.41,
-        "max": 1325.2,
+        "mean": 1278,
+        "median": 1274.8,
+        "min": 1247.2,
+        "max": 1312,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -3.866419753086423, "valueChange": -52.196666666666715 },
-          "median": { "percentChange": -4.345891426876308, "valueChange": -58.600000000000136 },
-          "min": { "percentChange": -4.809381980640351, "valueChange": -64.58999999999992 },
-          "max": { "percentChange": -2.4584130722802784, "valueChange": -33.399999999999864 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -1.5259117329025162, "valueChange": -19.803333333333285 },
+          "median": { "percentChange": -1.1629710032563187, "valueChange": -15 },
+          "min": { "percentChange": -2.4413138195101753, "valueChange": -31.210000000000036 },
+          "max": { "percentChange": -0.9960760639903445, "valueChange": -13.200000000000045 }
         }
       },
       "bytesPerSecond": {
         "unit": "bytes",
-        "mean": 245703202.13333333,
-        "median": 244174028.8,
-        "min": 242024448,
-        "max": 250911129.6,
+        "mean": 241963281.0666667,
+        "median": 241342873.6,
+        "min": 236152422.4,
+        "max": 248394547.2,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -3.866732764662637, "valueChange": -9882828.799999982 },
-          "median": { "percentChange": -4.363673699881923, "valueChange": -11141120 },
-          "min": { "percentChange": -4.804866731968863, "valueChange": -12215910.400000006 },
-          "max": { "percentChange": -2.446109157621159, "valueChange": -6291456 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -1.5221295588313608, "valueChange": -3739921.066666633 },
+          "median": { "percentChange": -1.1594825272424787, "valueChange": -2831155.200000018 },
+          "min": { "percentChange": -2.426211751963171, "valueChange": -5872025.599999994 },
+          "max": { "percentChange": -1.0029775897194821, "valueChange": -2516582.400000006 }
         }
       },
       "avgLatency": {
         "unit": "ms",
-        "mean": 3.1666666666666665,
+        "mean": 3.24,
         "median": 3.14,
-        "min": 3.1,
-        "max": 3.26,
+        "min": 3.09,
+        "max": 3.49,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 3.3732317736670354, "valueChange": 0.1033333333333335 },
-          "median": { "percentChange": 2.6143790849673225, "valueChange": 0.08000000000000007 },
-          "min": { "percentChange": 1.3071895424836613, "valueChange": 0.040000000000000036 },
-          "max": { "percentChange": 6.188925081433223, "valueChange": 0.18999999999999995 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 2.315789473684222, "valueChange": 0.0733333333333337 },
+          "median": { "percentChange": 0, "valueChange": 0 },
+          "min": { "percentChange": -0.3225806451612978, "valueChange": -0.010000000000000231 },
+          "max": { "percentChange": 7.055214723926394, "valueChange": 0.23000000000000043 }
         }
       },
       "p50Latency": {
@@ -669,7 +669,7 @@
         "min": 3,
         "max": 3,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 0, "valueChange": 0 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
@@ -678,58 +678,58 @@
       },
       "p75Latency": {
         "unit": "ms",
-        "mean": 3,
-        "median": 3,
-        "min": 3,
-        "max": 3,
-        "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 0, "valueChange": 0 },
-          "median": { "percentChange": 0, "valueChange": 0 },
-          "min": { "percentChange": 0, "valueChange": 0 },
-          "max": { "percentChange": 0, "valueChange": 0 }
-        }
-      },
-      "p90Latency": {
-        "unit": "ms",
         "mean": 3.3333333333333335,
         "median": 3,
         "min": 3,
         "max": 4,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 11.111111111111116, "valueChange": 0.3333333333333335 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
           "max": { "percentChange": 33.33333333333333, "valueChange": 1 }
         }
       },
-      "p99Latency": {
+      "p90Latency": {
         "unit": "ms",
-        "mean": 5.666666666666667,
-        "median": 6,
-        "min": 5,
-        "max": 6,
+        "mean": 3.6666666666666665,
+        "median": 4,
+        "min": 3,
+        "max": 4,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 0, "valueChange": 0 },
-          "median": { "percentChange": 0, "valueChange": 0 },
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 9.999999999999991, "valueChange": 0.33333333333333304 },
+          "median": { "percentChange": 33.33333333333333, "valueChange": 1 },
           "min": { "percentChange": 0, "valueChange": 0 },
           "max": { "percentChange": 0, "valueChange": 0 }
         }
       },
-      "maxLatency": {
+      "p99Latency": {
         "unit": "ms",
-        "mean": 8,
-        "median": 8,
-        "min": 7,
-        "max": 9,
+        "mean": 6,
+        "median": 6,
+        "min": 5,
+        "max": 7,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 4.347826086956517, "valueChange": 0.33333333333333304 },
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 5.882352941176465, "valueChange": 0.33333333333333304 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
-          "max": { "percentChange": 12.5, "valueChange": 1 }
+          "max": { "percentChange": 16.666666666666664, "valueChange": 1 }
+        }
+      },
+      "maxLatency": {
+        "unit": "ms",
+        "mean": 7,
+        "median": 7,
+        "min": 7,
+        "max": 7,
+        "variance": {
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -12.5, "valueChange": -1 },
+          "median": { "percentChange": -12.5, "valueChange": -1 },
+          "min": { "percentChange": 0, "valueChange": 0 },
+          "max": { "percentChange": -22.22222222222222, "valueChange": -2 }
         }
       }
     },
@@ -737,16 +737,16 @@
       "connections": 10,
       "requests": {
         "unit": "requests",
-        "mean": 7558.333333333333,
-        "median": 7655,
-        "min": 7308,
-        "max": 7712,
+        "mean": 7346.666666666667,
+        "median": 7307,
+        "min": 7148,
+        "max": 7585,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -3.988652242029047, "valueChange": -314 },
-          "median": { "percentChange": -2.670057215511761, "valueChange": -210 },
-          "min": { "percentChange": -6.845124282982791, "valueChange": -537 },
-          "max": { "percentChange": -2.4661692171493614, "valueChange": -195 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -2.8004410143329577, "valueChange": -211.66666666666606 },
+          "median": { "percentChange": -4.546048334421946, "valueChange": -348 },
+          "min": { "percentChange": -2.1893814997263275, "valueChange": -160 },
+          "max": { "percentChange": -1.6467842323651454, "valueChange": -127 }
         }
       },
       "errors": {
@@ -756,7 +756,7 @@
         "min": 0,
         "max": 0,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 0, "valueChange": 0 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
@@ -765,44 +765,44 @@
       },
       "requestsPerSecond": {
         "unit": "requests",
-        "mean": 1511.6666666666667,
-        "median": 1531,
-        "min": 1461.6,
-        "max": 1542.4,
+        "mean": 1469.3333333333333,
+        "median": 1461.4,
+        "min": 1429.6,
+        "max": 1517,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -3.9886522420290302, "valueChange": -62.79999999999973 },
-          "median": { "percentChange": -2.670057215511761, "valueChange": -42 },
-          "min": { "percentChange": -6.845124282982798, "valueChange": -107.40000000000009 },
-          "max": { "percentChange": -2.4661692171493614, "valueChange": -39 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -2.800441014332976, "valueChange": -42.333333333333485 },
+          "median": { "percentChange": -4.546048334421941, "valueChange": -69.59999999999991 },
+          "min": { "percentChange": -2.1893814997263275, "valueChange": -32 },
+          "max": { "percentChange": -1.6467842323651511, "valueChange": -25.40000000000009 }
         }
       },
       "bytesPerSecond": {
         "unit": "bytes",
-        "mean": 286160759.46999997,
-        "median": 289800192,
-        "min": 276732313.61,
-        "max": 291949772.8,
+        "mean": 278178474.67,
+        "median": 276640563.2,
+        "min": 270611251.2,
+        "max": 287283609.61,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -3.9999413712800065, "valueChange": -11923182.933333397 },
-          "median": { "percentChange": -2.6934248745708924, "valueChange": -8021606.399999976 },
-          "min": { "percentChange": -6.851672104637159, "valueChange": -20355481.589999974 },
-          "max": { "percentChange": -2.4695682666787735, "valueChange": -7392460.810000002 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -2.789440737711204, "valueChange": -7982284.799999952 },
+          "median": { "percentChange": -4.540931705110814, "valueChange": -13159628.800000012 },
+          "min": { "percentChange": -2.211907359191332, "valueChange": -6121062.410000026 },
+          "max": { "percentChange": -1.5982760134554204, "valueChange": -4666163.189999998 }
         }
       },
       "avgLatency": {
         "unit": "ms",
-        "mean": 6.206666666666667,
-        "median": 6.17,
-        "min": 6.13,
-        "max": 6.32,
+        "mean": 6.243333333333333,
+        "median": 6.19,
+        "min": 6.17,
+        "max": 6.37,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 1.5821058374250012, "valueChange": 0.09666666666666757 },
-          "median": { "percentChange": 1.1475409836065622, "valueChange": 0.07000000000000028 },
-          "min": { "percentChange": 0.4918032786885287, "valueChange": 0.03000000000000025 },
-          "max": { "percentChange": 3.0995106035889135, "valueChange": 0.1900000000000004 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 0.590762620837801, "valueChange": 0.03666666666666618 },
+          "median": { "percentChange": 0.3241491085899589, "valueChange": 0.020000000000000462 },
+          "min": { "percentChange": 0.652528548123981, "valueChange": 0.040000000000000036 },
+          "max": { "percentChange": 0.7911392405063262, "valueChange": 0.04999999999999982 }
         }
       },
       "p50Latency": {
@@ -812,7 +812,7 @@
         "min": 6,
         "max": 6,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 0, "valueChange": 0 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
@@ -826,7 +826,7 @@
         "min": 6,
         "max": 6,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 0, "valueChange": 0 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
@@ -837,42 +837,42 @@
         "unit": "ms",
         "mean": 7,
         "median": 7,
-        "min": 6,
-        "max": 8,
+        "min": 7,
+        "max": 7,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 10.526315789473689, "valueChange": 0.666666666666667 },
-          "median": { "percentChange": 16.666666666666664, "valueChange": 1 },
-          "min": { "percentChange": 0, "valueChange": 0 },
-          "max": { "percentChange": 14.285714285714285, "valueChange": 1 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 0, "valueChange": 0 },
+          "median": { "percentChange": 0, "valueChange": 0 },
+          "min": { "percentChange": 16.666666666666664, "valueChange": 1 },
+          "max": { "percentChange": -12.5, "valueChange": -1 }
         }
       },
       "p99Latency": {
         "unit": "ms",
-        "mean": 8.333333333333334,
-        "median": 8,
+        "mean": 9,
+        "median": 9,
         "min": 8,
-        "max": 9,
+        "max": 10,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 4.166666666666674, "valueChange": 0.3333333333333339 },
-          "median": { "percentChange": 0, "valueChange": 0 },
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 7.999999999999992, "valueChange": 0.6666666666666661 },
+          "median": { "percentChange": 12.5, "valueChange": 1 },
           "min": { "percentChange": 0, "valueChange": 0 },
-          "max": { "percentChange": 12.5, "valueChange": 1 }
+          "max": { "percentChange": 11.11111111111111, "valueChange": 1 }
         }
       },
       "maxLatency": {
         "unit": "ms",
-        "mean": 12.333333333333334,
-        "median": 12,
-        "min": 10,
-        "max": 15,
+        "mean": 13,
+        "median": 13,
+        "min": 13,
+        "max": 13,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 12.121212121212126, "valueChange": 1.333333333333334 },
-          "median": { "percentChange": 9.090909090909092, "valueChange": 1 },
-          "min": { "percentChange": 0, "valueChange": 0 },
-          "max": { "percentChange": 25, "valueChange": 3 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 5.4054054054054, "valueChange": 0.6666666666666661 },
+          "median": { "percentChange": 8.333333333333332, "valueChange": 1 },
+          "min": { "percentChange": 30, "valueChange": 3 },
+          "max": { "percentChange": -13.333333333333334, "valueChange": -2 }
         }
       }
     },
@@ -880,16 +880,16 @@
       "connections": 25,
       "requests": {
         "unit": "requests",
-        "mean": 8151.666666666667,
-        "median": 8406,
-        "min": 7598,
-        "max": 8451,
+        "mean": 8025,
+        "median": 8120,
+        "min": 7767,
+        "max": 8188,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -5.633802816901412, "valueChange": -486.66666666666697 },
-          "median": { "percentChange": -2.6970714203032755, "valueChange": -233 },
-          "min": { "percentChange": -11.825461297435302, "valueChange": -1019 },
-          "max": { "percentChange": -2.4021249566924587, "valueChange": -208 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -1.5538744632999424, "valueChange": -126.66666666666697 },
+          "median": { "percentChange": -3.402331667856293, "valueChange": -286 },
+          "min": { "percentChange": 2.2242695446170044, "valueChange": 169 },
+          "max": { "percentChange": -3.1120577446456044, "valueChange": -263 }
         }
       },
       "errors": {
@@ -899,7 +899,7 @@
         "min": 0,
         "max": 0,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 0, "valueChange": 0 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
@@ -908,114 +908,114 @@
       },
       "requestsPerSecond": {
         "unit": "requests",
-        "mean": 1630.3333333333333,
-        "median": 1681.2,
-        "min": 1519.6,
-        "max": 1690.2,
+        "mean": 1605,
+        "median": 1624,
+        "min": 1553.4,
+        "max": 1637.6,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -5.633802816901417, "valueChange": -97.33333333333348 },
-          "median": { "percentChange": -2.6970714203032706, "valueChange": -46.59999999999991 },
-          "min": { "percentChange": -11.825461297435313, "valueChange": -203.80000000000018 },
-          "max": { "percentChange": -2.402124956692454, "valueChange": -41.59999999999991 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -1.553874463299934, "valueChange": -25.333333333333258 },
+          "median": { "percentChange": -3.4023316678562963, "valueChange": -57.200000000000045 },
+          "min": { "percentChange": 2.224269544617017, "valueChange": 33.80000000000018 },
+          "max": { "percentChange": -3.1120577446456124, "valueChange": -52.600000000000136 }
         }
       },
       "bytesPerSecond": {
         "unit": "bytes",
-        "mean": 308661452.8,
-        "median": 318269030.4,
-        "min": 287716147.2,
-        "max": 319999180.8,
+        "mean": 303868586.67333335,
+        "median": 307468697.61,
+        "min": 294099353.61,
+        "max": 310037708.8,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -5.630359862146348, "valueChange": -18415616 },
-          "median": { "percentChange": -2.692955037268585, "valueChange": -8808038.400000036 },
-          "min": { "percentChange": -11.82212581344903, "valueChange": -38574489.600000024 },
-          "max": { "percentChange": -2.3986567522187574, "valueChange": -7864320 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -1.5527906329697239, "valueChange": -4792866.126666665 },
+          "median": { "percentChange": -3.393460173120244, "valueChange": -10800332.789999962 },
+          "min": { "percentChange": 2.218577744808626, "valueChange": 6383206.410000026 },
+          "max": { "percentChange": -3.1129679691980012, "valueChange": -9961472 }
         }
       },
       "avgLatency": {
         "unit": "ms",
-        "mean": 14.896666666666667,
-        "median": 14.38,
-        "min": 14.36,
-        "max": 15.95,
+        "mean": 15.076666666666666,
+        "median": 14.9,
+        "min": 14.73,
+        "max": 15.6,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 6.556986170720086, "valueChange": 0.9166666666666679 },
-          "median": { "percentChange": 2.7877055039313836, "valueChange": 0.39000000000000057 },
-          "min": { "percentChange": 2.939068100358424, "valueChange": 0.41000000000000014 },
-          "max": { "percentChange": 13.928571428571423, "valueChange": 1.9499999999999993 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 1.2083240098456012, "valueChange": 0.17999999999999972 },
+          "median": { "percentChange": 3.6161335187760746, "valueChange": 0.5199999999999996 },
+          "min": { "percentChange": 2.576601671309199, "valueChange": 0.370000000000001 },
+          "max": { "percentChange": -2.194357366771158, "valueChange": -0.34999999999999964 }
         }
       },
       "p50Latency": {
         "unit": "ms",
-        "mean": 14.333333333333334,
-        "median": 14,
+        "mean": 14.666666666666666,
+        "median": 15,
         "min": 14,
         "max": 15,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 2.3809523809523854, "valueChange": 0.3333333333333339 },
-          "median": { "percentChange": 0, "valueChange": 0 },
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 2.325581395348829, "valueChange": 0.33333333333333215 },
+          "median": { "percentChange": 7.142857142857142, "valueChange": 1 },
           "min": { "percentChange": 0, "valueChange": 0 },
-          "max": { "percentChange": 7.142857142857142, "valueChange": 1 }
+          "max": { "percentChange": 0, "valueChange": 0 }
         }
       },
       "p75Latency": {
         "unit": "ms",
-        "mean": 15.333333333333334,
-        "median": 15,
-        "min": 14,
-        "max": 17,
+        "mean": 15.666666666666666,
+        "median": 16,
+        "min": 15,
+        "max": 16,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 6.976744186046512, "valueChange": 1 },
-          "median": { "percentChange": 7.142857142857142, "valueChange": 1 },
-          "min": { "percentChange": 0, "valueChange": 0 },
-          "max": { "percentChange": 13.333333333333334, "valueChange": 2 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 2.173913043478253, "valueChange": 0.33333333333333215 },
+          "median": { "percentChange": 6.666666666666667, "valueChange": 1 },
+          "min": { "percentChange": 7.142857142857142, "valueChange": 1 },
+          "max": { "percentChange": -5.88235294117647, "valueChange": -1 }
         }
       },
       "p90Latency": {
         "unit": "ms",
-        "mean": 16.666666666666668,
-        "median": 16,
+        "mean": 17,
+        "median": 17,
         "min": 16,
         "max": 18,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 6.382978723404268, "valueChange": 1.0000000000000018 },
-          "median": { "percentChange": 0, "valueChange": 0 },
-          "min": { "percentChange": 6.666666666666667, "valueChange": 1 },
-          "max": { "percentChange": 12.5, "valueChange": 2 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 1.9999999999999927, "valueChange": 0.33333333333333215 },
+          "median": { "percentChange": 6.25, "valueChange": 1 },
+          "min": { "percentChange": 0, "valueChange": 0 },
+          "max": { "percentChange": 0, "valueChange": 0 }
         }
       },
       "p99Latency": {
         "unit": "ms",
-        "mean": 19.333333333333332,
-        "median": 17,
-        "min": 17,
-        "max": 24,
+        "mean": 18.333333333333332,
+        "median": 18,
+        "min": 18,
+        "max": 19,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 20.833333333333325, "valueChange": 3.333333333333332 },
-          "median": { "percentChange": 6.25, "valueChange": 1 },
-          "min": { "percentChange": 6.25, "valueChange": 1 },
-          "max": { "percentChange": 50, "valueChange": 8 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -5.172413793103449, "valueChange": -1 },
+          "median": { "percentChange": 5.88235294117647, "valueChange": 1 },
+          "min": { "percentChange": 5.88235294117647, "valueChange": 1 },
+          "max": { "percentChange": -20.833333333333336, "valueChange": -5 }
         }
       },
       "maxLatency": {
         "unit": "ms",
-        "mean": 55.333333333333336,
-        "median": 67,
-        "min": 27,
-        "max": 72,
+        "mean": 40,
+        "median": 43,
+        "min": 33,
+        "max": 44,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 115.5844155844156, "valueChange": 29.666666666666668 },
-          "median": { "percentChange": 157.69230769230768, "valueChange": 41 },
-          "min": { "percentChange": 12.5, "valueChange": 3 },
-          "max": { "percentChange": 166.66666666666669, "valueChange": 45 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -27.710843373493976, "valueChange": -15.333333333333336 },
+          "median": { "percentChange": -35.82089552238806, "valueChange": -24 },
+          "min": { "percentChange": 22.22222222222222, "valueChange": 6 },
+          "max": { "percentChange": -38.88888888888889, "valueChange": -28 }
         }
       }
     },
@@ -1023,16 +1023,16 @@
       "connections": 50,
       "requests": {
         "unit": "requests",
-        "mean": 8425.333333333334,
-        "median": 8555,
-        "min": 8087,
-        "max": 8634,
+        "mean": 8130,
+        "median": 8129,
+        "min": 8038,
+        "max": 8223,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -5.382945272141935, "valueChange": -479.3333333333321 },
-          "median": { "percentChange": -4.0596613210721095, "valueChange": -362 },
-          "min": { "percentChange": -8.652434203094996, "valueChange": -766 },
-          "max": { "percentChange": -3.4660107334525936, "valueChange": -310 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -3.5053014717518662, "valueChange": -295.33333333333394 },
+          "median": { "percentChange": -4.979544126241963, "valueChange": -426 },
+          "min": { "percentChange": -0.6059107209101027, "valueChange": -49 },
+          "max": { "percentChange": -4.760250173731758, "valueChange": -411 }
         }
       },
       "errors": {
@@ -1042,7 +1042,7 @@
         "min": 0,
         "max": 0,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 0, "valueChange": 0 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
@@ -1051,114 +1051,114 @@
       },
       "requestsPerSecond": {
         "unit": "requests",
-        "mean": 1685.0666666666668,
-        "median": 1711,
-        "min": 1617.4,
-        "max": 1726.8,
+        "mean": 1626,
+        "median": 1625.8,
+        "min": 1607.6,
+        "max": 1644.6,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -5.382945272141941, "valueChange": -95.86666666666656 },
-          "median": { "percentChange": -4.059661321072115, "valueChange": -72.40000000000009 },
-          "min": { "percentChange": -8.652434203094986, "valueChange": -153.19999999999982 },
-          "max": { "percentChange": -3.4660107334525936, "valueChange": -62 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -3.505301471751869, "valueChange": -59.06666666666683 },
+          "median": { "percentChange": -4.979544126241967, "valueChange": -85.20000000000005 },
+          "min": { "percentChange": -0.6059107209101139, "valueChange": -9.800000000000182 },
+          "max": { "percentChange": -4.760250173731761, "valueChange": -82.20000000000005 }
         }
       },
       "bytesPerSecond": {
         "unit": "bytes",
-        "mean": 319037986.13666666,
-        "median": 323983769.61,
-        "min": 306210406.4,
-        "max": 326919782.4,
+        "mean": 307800746.67,
+        "median": 307783270.4,
+        "min": 304322969.61,
+        "max": 311296000,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -5.380050275946505, "valueChange": -18140364.800000012 },
-          "median": { "percentChange": -4.052480394523164, "valueChange": -13683916.789999962 },
-          "min": { "percentChange": -8.66369536592714, "valueChange": -29045555.21000004 },
-          "max": { "percentChange": -3.4528141209259218, "valueChange": -11691622.400000036 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -3.5222261783751763, "valueChange": -11237239.466666639 },
+          "median": { "percentChange": -5.000404566408254, "valueChange": -16200499.210000038 },
+          "min": { "percentChange": -0.6163855801603357, "valueChange": -1887436.7899999619 },
+          "max": { "percentChange": -4.7790874829604615, "valueChange": -15623782.399999976 }
         }
       },
       "avgLatency": {
         "unit": "ms",
-        "mean": 29.113333333333333,
-        "median": 28.66,
-        "min": 28.36,
-        "max": 30.32,
+        "mean": 30.173333333333336,
+        "median": 30.19,
+        "min": 29.82,
+        "max": 30.51,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 5.789728682170544, "valueChange": 1.5933333333333337 },
-          "median": { "percentChange": 4.218181818181819, "valueChange": 1.1600000000000001 },
-          "min": { "percentChange": 3.428154631655717, "valueChange": 0.9399999999999977 },
-          "max": { "percentChange": 9.696092619392184, "valueChange": 2.6799999999999997 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 3.640943439432112, "valueChange": 1.0600000000000023 },
+          "median": { "percentChange": 5.338450802512216, "valueChange": 1.5300000000000011 },
+          "min": { "percentChange": 5.14809590973202, "valueChange": 1.4600000000000009 },
+          "max": { "percentChange": 0.6266490765171546, "valueChange": 0.19000000000000128 }
         }
       },
       "p50Latency": {
         "unit": "ms",
-        "mean": 28.666666666666668,
-        "median": 28,
-        "min": 28,
+        "mean": 29.666666666666668,
+        "median": 30,
+        "min": 29,
         "max": 30,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 6.172839506172844, "valueChange": 1.6666666666666679 },
-          "median": { "percentChange": 3.7037037037037033, "valueChange": 1 },
-          "min": { "percentChange": 3.7037037037037033, "valueChange": 1 },
-          "max": { "percentChange": 11.11111111111111, "valueChange": 3 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 3.488372093023256, "valueChange": 1 },
+          "median": { "percentChange": 7.142857142857142, "valueChange": 2 },
+          "min": { "percentChange": 3.571428571428571, "valueChange": 1 },
+          "max": { "percentChange": 0, "valueChange": 0 }
         }
       },
       "p75Latency": {
         "unit": "ms",
-        "mean": 30,
-        "median": 30,
-        "min": 29,
-        "max": 31,
+        "mean": 31.333333333333332,
+        "median": 31,
+        "min": 31,
+        "max": 32,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 4.65116279069767, "valueChange": 1.3333333333333321 },
-          "median": { "percentChange": 3.4482758620689653, "valueChange": 1 },
-          "min": { "percentChange": 3.571428571428571, "valueChange": 1 },
-          "max": { "percentChange": 6.896551724137931, "valueChange": 2 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 4.44444444444444, "valueChange": 1.3333333333333321 },
+          "median": { "percentChange": 3.3333333333333335, "valueChange": 1 },
+          "min": { "percentChange": 6.896551724137931, "valueChange": 2 },
+          "max": { "percentChange": 3.225806451612903, "valueChange": 1 }
         }
       },
       "p90Latency": {
         "unit": "ms",
-        "mean": 30.666666666666668,
-        "median": 30,
-        "min": 29,
+        "mean": 32.333333333333336,
+        "median": 32,
+        "min": 32,
         "max": 33,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 5.747126436781613, "valueChange": 1.6666666666666679 },
-          "median": { "percentChange": 3.4482758620689653, "valueChange": 1 },
-          "min": { "percentChange": 0, "valueChange": 0 },
-          "max": { "percentChange": 13.793103448275861, "valueChange": 4 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 5.434782608695656, "valueChange": 1.6666666666666679 },
+          "median": { "percentChange": 6.666666666666667, "valueChange": 2 },
+          "min": { "percentChange": 10.344827586206897, "valueChange": 3 },
+          "max": { "percentChange": 0, "valueChange": 0 }
         }
       },
       "p99Latency": {
         "unit": "ms",
-        "mean": 39.666666666666664,
-        "median": 38,
-        "min": 35,
-        "max": 46,
+        "mean": 42,
+        "median": 43,
+        "min": 38,
+        "max": 45,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 10.18518518518518, "valueChange": 3.6666666666666643 },
-          "median": { "percentChange": 2.7027027027027026, "valueChange": 1 },
-          "min": { "percentChange": 6.0606060606060606, "valueChange": 2 },
-          "max": { "percentChange": 21.052631578947366, "valueChange": 8 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 5.882352941176476, "valueChange": 2.3333333333333357 },
+          "median": { "percentChange": 13.157894736842104, "valueChange": 5 },
+          "min": { "percentChange": 8.571428571428571, "valueChange": 3 },
+          "max": { "percentChange": -2.1739130434782608, "valueChange": -1 }
         }
       },
       "maxLatency": {
         "unit": "ms",
-        "mean": 63,
-        "median": 56,
-        "min": 55,
-        "max": 78,
+        "mean": 100.33333333333333,
+        "median": 105,
+        "min": 57,
+        "max": 139,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -17.826086956521745, "valueChange": -13.666666666666671 },
-          "median": { "percentChange": -26.31578947368421, "valueChange": -20 },
-          "min": { "percentChange": -27.631578947368425, "valueChange": -21 },
-          "max": { "percentChange": 0, "valueChange": 0 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 59.25925925925925, "valueChange": 37.33333333333333 },
+          "median": { "percentChange": 87.5, "valueChange": 49 },
+          "min": { "percentChange": 3.6363636363636362, "valueChange": 2 },
+          "max": { "percentChange": 78.2051282051282, "valueChange": 61 }
         }
       }
     },
@@ -1166,16 +1166,16 @@
       "connections": 100,
       "requests": {
         "unit": "requests",
-        "mean": 8268,
-        "median": 8482,
-        "min": 7685,
-        "max": 8637,
+        "mean": 8279,
+        "median": 8264,
+        "min": 8210,
+        "max": 8363,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -8.748436465307918, "valueChange": -792.6666666666661 },
-          "median": { "percentChange": -6.451968677622147, "valueChange": -585 },
-          "min": { "percentChange": -14.800443458980045, "valueChange": -1335 },
-          "max": { "percentChange": -5.035733919736119, "valueChange": -458 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 0.13304305757135945, "valueChange": 11 },
+          "median": { "percentChange": -2.570148549870314, "valueChange": -218 },
+          "min": { "percentChange": 6.831489915419649, "valueChange": 525 },
+          "max": { "percentChange": -3.172397823318282, "valueChange": -274 }
         }
       },
       "errors": {
@@ -1185,7 +1185,7 @@
         "min": 0,
         "max": 0,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 0, "valueChange": 0 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
@@ -1194,114 +1194,114 @@
       },
       "requestsPerSecond": {
         "unit": "requests",
-        "mean": 1653.6000000000001,
-        "median": 1696.4,
-        "min": 1537,
-        "max": 1727.4,
+        "mean": 1655.8,
+        "median": 1652.8,
+        "min": 1642,
+        "max": 1672.6,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -8.748436465307911, "valueChange": -158.53333333333308 },
-          "median": { "percentChange": -6.451968677622146, "valueChange": -117 },
-          "min": { "percentChange": -14.800443458980045, "valueChange": -267 },
-          "max": { "percentChange": -5.0357339197361135, "valueChange": -91.59999999999991 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 0.13304305757134846, "valueChange": 2.199999999999818 },
+          "median": { "percentChange": -2.5701485498703214, "valueChange": -43.600000000000136 },
+          "min": { "percentChange": 6.831489915419649, "valueChange": 105 },
+          "max": { "percentChange": -3.1723978233182923, "valueChange": -54.80000000000018 }
         }
       },
       "bytesPerSecond": {
         "unit": "bytes",
-        "mean": 313061102.93666667,
-        "median": 321152614.4,
-        "min": 290953625.61,
-        "max": 327077068.8,
+        "mean": 313445580.80333334,
+        "median": 312868864,
+        "min": 310824140.8,
+        "max": 316643737.61,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -8.751241626892025, "valueChange": -30024226.133333325 },
-          "median": { "percentChange": -6.4594945407345294, "valueChange": -22177382.400000036 },
-          "min": { "percentChange": -14.81310921746483, "valueChange": -50593792 },
-          "max": { "percentChange": -5.023978077186572, "valueChange": -17301504 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 0.12281240405150422, "valueChange": 384477.8666666746 },
+          "median": { "percentChange": -2.579381274997952, "valueChange": -8283750.399999976 },
+          "min": { "percentChange": 6.829444090390827, "valueChange": 19870515.189999998 },
+          "max": { "percentChange": -3.1898693565643197, "valueChange": -10433331.189999998 }
         }
       },
       "avgLatency": {
         "unit": "ms",
-        "mean": 59.72,
-        "median": 58,
-        "min": 57.05,
-        "max": 64.11,
+        "mean": 59.52333333333333,
+        "median": 59.62,
+        "min": 58.89,
+        "max": 60.06,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 9.813055470425986, "valueChange": 5.336666666666666 },
-          "median": { "percentChange": 6.735369893264623, "valueChange": 3.6599999999999966 },
-          "min": { "percentChange": 5.277726517807713, "valueChange": 2.8599999999999994 },
-          "max": { "percentChange": 17.374588062980596, "valueChange": 9.490000000000002 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -0.32931457914712897, "valueChange": -0.19666666666666544 },
+          "median": { "percentChange": 2.7931034482758577, "valueChange": 1.6199999999999974 },
+          "min": { "percentChange": 3.225241016652066, "valueChange": 1.8400000000000034 },
+          "max": { "percentChange": -6.317267197005143, "valueChange": -4.049999999999997 }
         }
       },
       "p50Latency": {
         "unit": "ms",
-        "mean": 58.666666666666664,
-        "median": 57,
-        "min": 56,
-        "max": 63,
+        "mean": 59,
+        "median": 59,
+        "min": 58,
+        "max": 60,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 7.975460122699378, "valueChange": 4.333333333333329 },
-          "median": { "percentChange": 5.555555555555555, "valueChange": 3 },
-          "min": { "percentChange": 3.7037037037037033, "valueChange": 2 },
-          "max": { "percentChange": 14.545454545454545, "valueChange": 8 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 0.5681818181818222, "valueChange": 0.3333333333333357 },
+          "median": { "percentChange": 3.508771929824561, "valueChange": 2 },
+          "min": { "percentChange": 3.571428571428571, "valueChange": 2 },
+          "max": { "percentChange": -4.761904761904762, "valueChange": -3 }
         }
       },
       "p75Latency": {
         "unit": "ms",
-        "mean": 63.666666666666664,
-        "median": 62,
+        "mean": 61.333333333333336,
+        "median": 61,
         "min": 61,
-        "max": 68,
+        "max": 62,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 14.37125748502994, "valueChange": 8 },
-          "median": { "percentChange": 10.714285714285714, "valueChange": 6 },
-          "min": { "percentChange": 10.909090909090908, "valueChange": 6 },
-          "max": { "percentChange": 21.428571428571427, "valueChange": 12 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -3.664921465968579, "valueChange": -2.3333333333333286 },
+          "median": { "percentChange": -1.6129032258064515, "valueChange": -1 },
+          "min": { "percentChange": 0, "valueChange": 0 },
+          "max": { "percentChange": -8.823529411764707, "valueChange": -6 }
         }
       },
       "p90Latency": {
         "unit": "ms",
-        "mean": 76.66666666666667,
-        "median": 76,
-        "min": 74,
-        "max": 80,
+        "mean": 75,
+        "median": 75,
+        "min": 73,
+        "max": 77,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 13.30049261083744, "valueChange": 9 },
-          "median": { "percentChange": 11.76470588235294, "valueChange": 8 },
-          "min": { "percentChange": 13.846153846153847, "valueChange": 9 },
-          "max": { "percentChange": 14.285714285714285, "valueChange": 10 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -2.173913043478267, "valueChange": -1.6666666666666714 },
+          "median": { "percentChange": -1.3157894736842104, "valueChange": -1 },
+          "min": { "percentChange": -1.3513513513513513, "valueChange": -1 },
+          "max": { "percentChange": -3.75, "valueChange": -3 }
         }
       },
       "p99Latency": {
         "unit": "ms",
-        "mean": 105.66666666666667,
+        "mean": 104.66666666666667,
         "median": 105,
-        "min": 99,
-        "max": 113,
+        "min": 102,
+        "max": 107,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 16.544117647058822, "valueChange": 15 },
-          "median": { "percentChange": 15.384615384615385, "valueChange": 14 },
-          "min": { "percentChange": 12.5, "valueChange": 11 },
-          "max": { "percentChange": 21.50537634408602, "valueChange": 20 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -0.9463722397476341, "valueChange": -1 },
+          "median": { "percentChange": 0, "valueChange": 0 },
+          "min": { "percentChange": 3.0303030303030303, "valueChange": 3 },
+          "max": { "percentChange": -5.3097345132743365, "valueChange": -6 }
         }
       },
       "maxLatency": {
         "unit": "ms",
-        "mean": 303.6666666666667,
-        "median": 249,
-        "min": 238,
-        "max": 424,
+        "mean": 617,
+        "median": 656,
+        "min": 405,
+        "max": 790,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 18.31168831168831, "valueChange": 47 },
-          "median": { "percentChange": -20.192307692307693, "valueChange": -63 },
-          "min": { "percentChange": 65.27777777777779, "valueChange": 94 },
-          "max": { "percentChange": 35.03184713375796, "valueChange": 110 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 103.18331503841931, "valueChange": 313.3333333333333 },
+          "median": { "percentChange": 163.45381526104416, "valueChange": 407 },
+          "min": { "percentChange": 70.16806722689076, "valueChange": 167 },
+          "max": { "percentChange": 86.32075471698113, "valueChange": 366 }
         }
       }
     },
@@ -1309,16 +1309,16 @@
       "connections": 200,
       "requests": {
         "unit": "requests",
-        "mean": 8372.333333333334,
-        "median": 8533,
-        "min": 8031,
-        "max": 8553,
+        "mean": 8282.333333333334,
+        "median": 8313,
+        "min": 8089,
+        "max": 8445,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -6.984409139725209, "valueChange": -628.6666666666661 },
-          "median": { "percentChange": -5.32564074115167, "valueChange": -480 },
-          "min": { "percentChange": -9.35665914221219, "valueChange": -829 },
-          "max": { "percentChange": -6.3198247535596925, "valueChange": -577 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -1.0749691444041884, "valueChange": -90 },
+          "median": { "percentChange": -2.5782257119418728, "valueChange": -220 },
+          "min": { "percentChange": 0.7222014693064376, "valueChange": 58 },
+          "max": { "percentChange": -1.2627148368993335, "valueChange": -108 }
         }
       },
       "errors": {
@@ -1328,7 +1328,7 @@
         "min": 0,
         "max": 0,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
           "mean": { "percentChange": 0, "valueChange": 0 },
           "median": { "percentChange": 0, "valueChange": 0 },
           "min": { "percentChange": 0, "valueChange": 0 },
@@ -1337,114 +1337,114 @@
       },
       "requestsPerSecond": {
         "unit": "requests",
-        "mean": 1674.4666666666665,
-        "median": 1706.6,
-        "min": 1606.2,
-        "max": 1710.6,
+        "mean": 1656.4666666666665,
+        "median": 1662.6,
+        "min": 1617.8,
+        "max": 1689,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -6.984409139725228, "valueChange": -125.73333333333358 },
-          "median": { "percentChange": -5.32564074115167, "valueChange": -96 },
-          "min": { "percentChange": -9.356659142212187, "valueChange": -165.79999999999995 },
-          "max": { "percentChange": -6.319824753559698, "valueChange": -115.40000000000009 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -1.0749691444041884, "valueChange": -18 },
+          "median": { "percentChange": -2.5782257119418728, "valueChange": -44 },
+          "min": { "percentChange": 0.7222014693064318, "valueChange": 11.599999999999909 },
+          "max": { "percentChange": -1.2627148368993284, "valueChange": -21.59999999999991 }
         }
       },
       "bytesPerSecond": {
         "unit": "bytes",
-        "mean": 316993262.93666667,
-        "median": 323092480,
-        "min": 304060825.61,
-        "max": 323826483.2,
+        "mean": 313567914.6666667,
+        "median": 314703872,
+        "min": 306262835.2,
+        "max": 319737036.8,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -6.998743816053716, "valueChange": -23855104.00333333 },
-          "median": { "percentChange": -5.330670561188535, "valueChange": -18192793.610000014 },
-          "min": { "percentChange": -9.37573247882049, "valueChange": -31457280 },
-          "max": { "percentChange": -6.33861551292745, "valueChange": -21915238.400000036 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": -1.0805744697117883, "valueChange": -3425348.269999981 },
+          "median": { "percentChange": -2.5963488843813387, "valueChange": -8388608 },
+          "min": { "percentChange": 0.7242003587875391, "valueChange": 2202009.589999974 },
+          "max": { "percentChange": -1.2628511292803295, "valueChange": -4089446.399999976 }
         }
       },
       "avgLatency": {
         "unit": "ms",
-        "mean": 117.55,
-        "median": 115.19,
-        "min": 114.97,
-        "max": 122.49,
+        "mean": 118.72333333333331,
+        "median": 118.09,
+        "min": 116.61,
+        "max": 121.47,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 7.420268664899926, "valueChange": 8.11999999999999 },
-          "median": { "percentChange": 5.4563764533553, "valueChange": 5.959999999999994 },
-          "min": { "percentChange": 6.611646884272993, "valueChange": 7.1299999999999955 },
-          "max": { "percentChange": 10.133069591800032, "valueChange": 11.269999999999996 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 0.9981568127038009, "valueChange": 1.1733333333333178 },
+          "median": { "percentChange": 2.5175796510113773, "valueChange": 2.9000000000000057 },
+          "min": { "percentChange": 1.4264590762807694, "valueChange": 1.6400000000000006 },
+          "max": { "percentChange": -0.8327210384521153, "valueChange": -1.019999999999996 }
         }
       },
       "p50Latency": {
         "unit": "ms",
-        "mean": 92.66666666666667,
-        "median": 93,
-        "min": 83,
-        "max": 102,
+        "mean": 93,
+        "median": 90,
+        "min": 89,
+        "max": 100,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 1.8315018315018368, "valueChange": 1.6666666666666714 },
-          "median": { "percentChange": 2.197802197802198, "valueChange": 2 },
-          "min": { "percentChange": -2.3529411764705883, "valueChange": -2 },
-          "max": { "percentChange": 5.154639175257731, "valueChange": 5 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 0.3597122302158222, "valueChange": 0.3333333333333286 },
+          "median": { "percentChange": -3.225806451612903, "valueChange": -3 },
+          "min": { "percentChange": 7.228915662650602, "valueChange": 6 },
+          "max": { "percentChange": -1.9607843137254901, "valueChange": -2 }
         }
       },
       "p75Latency": {
         "unit": "ms",
-        "mean": 115.66666666666667,
-        "median": 111,
-        "min": 106,
-        "max": 130,
+        "mean": 116.33333333333333,
+        "median": 114,
+        "min": 113,
+        "max": 122,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 0.5797101449275404, "valueChange": 0.6666666666666714 },
-          "median": { "percentChange": -4.310344827586207, "valueChange": -5 },
-          "min": { "percentChange": -1.8518518518518516, "valueChange": -2 },
-          "max": { "percentChange": 7.43801652892562, "valueChange": 9 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 0.5763688760806834, "valueChange": 0.6666666666666572 },
+          "median": { "percentChange": 2.7027027027027026, "valueChange": 3 },
+          "min": { "percentChange": 6.60377358490566, "valueChange": 7 },
+          "max": { "percentChange": -6.153846153846154, "valueChange": -8 }
         }
       },
       "p90Latency": {
         "unit": "ms",
-        "mean": 143.33333333333334,
-        "median": 135,
-        "min": 129,
-        "max": 166,
+        "mean": 145.66666666666666,
+        "median": 144,
+        "min": 139,
+        "max": 154,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": -1.1494252873563153, "valueChange": -1.6666666666666572 },
-          "median": { "percentChange": -2.1739130434782608, "valueChange": -3 },
-          "min": { "percentChange": -5.839416058394161, "valueChange": -8 },
-          "max": { "percentChange": 3.75, "valueChange": 6 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 1.627906976744173, "valueChange": 2.3333333333333144 },
+          "median": { "percentChange": 6.666666666666667, "valueChange": 9 },
+          "min": { "percentChange": 7.751937984496124, "valueChange": 10 },
+          "max": { "percentChange": -7.228915662650602, "valueChange": -12 }
         }
       },
       "p99Latency": {
         "unit": "ms",
-        "mean": 649.6666666666666,
-        "median": 322,
-        "min": 248,
-        "max": 1379,
+        "mean": 749.6666666666666,
+        "median": 632,
+        "min": 531,
+        "max": 1086,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 88.30917874396134, "valueChange": 304.66666666666663 },
-          "median": { "percentChange": -9.803921568627452, "valueChange": -35 },
-          "min": { "percentChange": -17.880794701986755, "valueChange": -54 },
-          "max": { "percentChange": 266.75531914893617, "valueChange": 1003 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 15.392508978963573, "valueChange": 100 },
+          "median": { "percentChange": 96.27329192546584, "valueChange": 310 },
+          "min": { "percentChange": 114.11290322580645, "valueChange": 283 },
+          "max": { "percentChange": -21.247280638143582, "valueChange": -293 }
         }
       },
       "maxLatency": {
         "unit": "ms",
-        "mean": 3483.3333333333335,
-        "median": 4305,
-        "min": 1329,
-        "max": 4816,
+        "mean": 4426,
+        "median": 4291,
+        "min": 4041,
+        "max": 4946,
         "variance": {
-          "comparedToMeasuredAt": "2026-12-04T01:38:18.001Z",
-          "mean": { "percentChange": 8.865506823627472, "valueChange": 283.66666666666697 },
-          "median": { "percentChange": 33.1580575317043, "valueChange": 1072 },
-          "min": { "percentChange": -29.86807387862797, "valueChange": -566 },
-          "max": { "percentChange": 7.716394542607919, "valueChange": 345 }
+          "comparedToMeasuredAt": "2026-12-04T12:01:54.803Z",
+          "mean": { "percentChange": 27.062200956937794, "valueChange": 942.6666666666665 },
+          "median": { "percentChange": -0.3252032520325203, "valueChange": -14 },
+          "min": { "percentChange": 204.0632054176072, "valueChange": 2712 },
+          "max": { "percentChange": 2.6993355481727574, "valueChange": 130 }
         }
       }
     }
